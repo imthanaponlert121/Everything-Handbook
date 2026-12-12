@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.env*
+*.swp
+.idea/
+.vscode/
+__pycache__/
+.venv/
+*.part
+.claude/settings.local.json
+.claude/token-log.jsonl

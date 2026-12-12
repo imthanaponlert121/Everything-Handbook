@@ -1,0 +1,21 @@
+name: Report a mistake
+description: Something in a page or script is wrong, unclear or broken
+title: "[Mistake]: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      placeholder: guides/ssh-key-login.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it say?

@@ -1,0 +1,10 @@
+name: Suggest a topic
+description: A note, guide, script or source you would like to see
+title: "[Idea]: "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should be added, and why?
+    validations:
+      required: true
